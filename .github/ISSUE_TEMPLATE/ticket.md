@@ -15,8 +15,8 @@ about: A feature, fix or piece of work
 
 <!--
 One behaviour per AC. Copy the block to add more.
-Write each AC as something a user does and sees, so it could be checked by a widget test
-(see docs/testing-guidelines.md). Existing tests may already cover it.
+Write each AC as something a user or API client does and the result they get, so it could be
+checked by an automated test. Existing tests may already cover it.
 Anything a test can't reach goes under Manual checks.
 -->
 
@@ -37,7 +37,7 @@ Anything a test can't reach goes under Manual checks.
 <!--
 Optional: what no automated test can reach. One check per line: what to do → what you should see.
 Say why it's manual when it isn't obvious, e.g.
-- [ ] (native paywall) Open the onboarding paywall → the close button shows after 3 seconds
+- [ ] (third-party service) Trigger a real purchase in the sandbox → access is granted
 -->
 
 - [ ] 
